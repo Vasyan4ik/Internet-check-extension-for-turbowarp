@@ -1,0 +1,2 @@
+README for turbowarp internet check extension
+This is an extension to check whether you're connected to the internet or not. It can be used for multiplayer games made on Turbowarp. Thank you for reading!
